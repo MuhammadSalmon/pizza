@@ -1,0 +1,6 @@
+{
+  "name": "Papa Pizza Dushanbe",
+  "description": "Responsive Papa Pizza web application featuring full menu, pizza customizer dialog, half-and-half builder, live order tracker with kitchen cam, interactive stories, bonus system, and checkout in TJS (Somoni).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
